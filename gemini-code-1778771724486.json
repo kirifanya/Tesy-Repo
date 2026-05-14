@@ -1,18 +1,18 @@
 {
-  "name": "Название вашего репозитория",
+  "name": "Apple Club",
   "identifier": "com.user.myrepo",
   "subtitle": "Лучшие приложения для iOS",
   "description": "Описание вашего репозитория и правил использования",
-  "iconURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/icons/repo_icon.png",
+  "iconURL": "https://github.com/kirifanya/Tesy-Repo/releases/download/Icons/emj.15.png",
   "apps": [
     {
-      "name": "Название приложения",
+      "name": "Geometry Dash",
       "bundleIdentifier": "com.example.app",
       "version": "1.0.0",
       "versionDate": "2026-05-14",
       "size": 10485760,
-      "downloadURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/apps/app_file.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/icons/app_icon.png",
+      "downloadURL": "https://github.com/kirifanya/Tesy-Repo/releases/download/Apps/Geometry.Dash.2.208.ipa",
+      "iconURL": "https://github.com/kirifanya/Tesy-Repo/releases/download/Icons/emj.15.png",
       "localizedDescription": "Краткое описание того, что делает это приложение."
     }
   ]
