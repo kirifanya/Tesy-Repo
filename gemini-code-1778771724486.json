@@ -1,0 +1,19 @@
+{
+  "name": "Название вашего репозитория",
+  "identifier": "com.user.myrepo",
+  "subtitle": "Лучшие приложения для iOS",
+  "description": "Описание вашего репозитория и правил использования",
+  "iconURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/icons/repo_icon.png",
+  "apps": [
+    {
+      "name": "Название приложения",
+      "bundleIdentifier": "com.example.app",
+      "version": "1.0.0",
+      "versionDate": "2026-05-14",
+      "size": 10485760,
+      "downloadURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/apps/app_file.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ВАШ_НИК/ИМЯ_РЕПО/main/icons/app_icon.png",
+      "localizedDescription": "Краткое описание того, что делает это приложение."
+    }
+  ]
+}
